@@ -1,0 +1,1501 @@
+ticket_id|opened_at|priority|channel|summary|resolved
+TCK-000001|2025-04-16 10:51:23|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000002|2025-06-11 13:34:14|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000003|2025-03-10 11:49:31|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000004|2025-07-18 06:41:00|high|email|Unable to login after password reset on the mobile app|N
+TCK-000005|2025-03-06 05:14:42|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000006|2025-02-24 00:21:24|medium|email|Payment failed but amount was debited from my account|N
+TCK-000007|2025-06-23 07:05:31|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000008|2025-03-17 09:44:48|medium|phone|Payment failed but amount was debited from my account|N
+TCK-000009|2025-06-01 09:05:17|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000010|2025-05-20 00:42:20|medium|email|Payment failed but amount was debited from my account|N
+TCK-000011|2025-02-16 15:53:28|low|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000012|2025-01-23 17:57:17|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000013|2025-01-24 15:37:57|medium|phone|Payment failed but amount was debited from my account|N
+TCK-000014|2025-03-29 03:21:22|low|email|Payment failed but amount was debited from my account|N
+TCK-000015|2025-05-15 15:44:59|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000016|2025-07-03 15:45:01|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000017|2025-06-25 16:18:13|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000018|2025-01-30 07:56:38|urgent|phone|Requesting an invoice copy for the last order placed|N
+TCK-000019|2025-02-17 08:58:28|high|chat|Payment failed but amount was debited from my account|N
+TCK-000020|2025-02-11 23:25:46|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000021|2025-04-08 07:36:01|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000022|2025-03-10 15:42:31|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000023|2025-02-15 03:10:00|high|email|Unable to login after password reset on the mobile app|N
+TCK-000024|2025-04-25 22:13:49|high|chat|Payment failed but amount was debited from my account|N
+TCK-000025|2025-05-15 22:12:06|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000026|2025-03-11 21:18:14|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000027|2025-05-30 11:15:00|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000028|2025-05-26 10:15:30|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000029|2025-06-04 15:14:36|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000030|2025-01-03 20:56:24|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000031|2025-07-06 01:18:18|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000032|2025-02-12 12:31:14|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000033|2025-06-09 16:25:36|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000034|2025-02-07 17:38:26|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000035|2025-07-08 12:22:02|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000036|2025-07-08 14:57:51|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000037|2025-07-07 06:29:43|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000038|2025-01-24 13:46:07|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000039|2025-04-09 00:54:32|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000040|2025-04-28 16:11:16|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-000041|2025-02-02 00:22:17|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000042|2025-06-15 17:23:28|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000043|2025-05-19 15:35:23|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000044|2025-05-20 04:35:47|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000045|2025-02-19 02:53:05|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000046|2025-01-02 08:15:51|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-000047|2025-06-24 16:58:33|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000048|2025-06-08 06:59:59|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000049|2025-06-26 02:11:21|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-000050|2025-02-15 14:54:19|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000051|2025-03-05 02:41:33|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000052|2025-07-18 03:47:55|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000053|2025-05-29 22:43:28|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000054|2025-06-04 19:51:29|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-000055|2025-06-28 21:51:22|medium|chat|Payment failed but amount was debited from my account|N
+TCK-000056|2025-04-21 13:53:52|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000057|2025-03-20 07:03:15|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-000058|2025-03-26 04:42:27|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000059|2025-05-25 08:10:39|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000060|2025-04-08 06:46:51|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000061|2025-02-06 10:30:00|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000062|2025-04-18 17:58:51|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000063|2025-04-11 03:59:34|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000064|2025-01-29 13:02:31|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000065|2025-01-15 18:39:42|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000066|2025-04-21 01:24:50|high|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000067|2025-06-07 21:39:56|high|phone|Payment failed but amount was debited from my account|N
+TCK-000068|2025-03-13 22:36:13|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000069|2025-01-23 10:10:05|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000070|2025-06-18 00:51:49|medium|chat|Payment failed but amount was debited from my account|N
+TCK-000071|2025-05-29 07:23:53|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000072|2025-02-06 16:57:35|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000073|2025-07-06 16:55:09|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000074|2025-07-11 12:41:10|high|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000075|2025-02-13 16:18:46|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000076|2025-05-04 12:27:04|low|phone|Unable to login after password reset on the mobile app|N
+TCK-000077|2025-03-02 08:45:21|high|phone|Requesting an invoice copy for the last order placed|N
+TCK-000078|2025-02-10 17:02:37|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000079|2025-01-02 19:16:46|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000080|2025-07-04 18:27:01|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000081|2025-02-27 03:46:09|medium|chat|Requesting an invoice copy for the last order placed|N
+TCK-000082|2025-01-31 15:52:06|low|email|Payment failed but amount was debited from my account|N
+TCK-000083|2025-03-31 21:26:31|low|email|Requesting an invoice copy for the last order placed|N
+TCK-000084|2025-03-19 15:03:46|low|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000085|2025-05-01 11:57:12|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000086|2025-06-25 01:30:40|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000087|2025-01-18 04:07:08|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000088|2025-04-10 15:04:13|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000089|2025-01-28 15:37:44|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000090|2025-04-09 22:00:11|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000091|2025-04-11 12:49:09|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000092|2025-03-18 13:46:35|urgent|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000093|2025-03-11 00:13:36|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000094|2025-03-17 06:28:56|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000095|2025-04-17 15:30:45|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000096|2025-04-10 06:17:07|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000097|2025-01-18 19:15:17|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000098|2025-05-31 23:42:24|urgent|email|Payment failed but amount was debited from my account|N
+TCK-000099|2025-07-11 06:32:58|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000100|2025-02-24 12:16:23|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000101|2025-05-19 23:41:20|high|phone|Requesting an invoice copy for the last order placed|N
+TCK-000102|2025-07-09 14:37:28|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000103|2025-07-10 13:09:34|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000104|2025-02-22 02:46:18|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000105|2025-07-15 17:37:02|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000106|2025-04-14 03:30:07|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000107|2025-05-03 13:17:59|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000108|2025-04-09 13:53:25|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000109|2025-04-21 07:20:23|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000110|2025-05-11 11:56:52|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000111|2025-04-19 03:46:12|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-000112|2025-04-14 19:46:28|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000113|2025-06-30 19:01:55|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000114|2025-03-10 03:13:29|high|phone|Requesting an invoice copy for the last order placed|N
+TCK-000115|2025-02-18 05:39:06|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000116|2025-04-01 13:22:29|urgent|email|Unable to login after password reset on the mobile app|N
+TCK-000117|2025-05-17 01:39:17|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000118|2025-06-25 16:24:43|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000119|2025-01-25 22:20:21|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000120|2025-02-19 13:46:53|high|email|Payment failed but amount was debited from my account|Y
+TCK-000121|2025-06-08 23:40:39|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000122|2025-05-12 04:19:55|medium|phone|Payment failed but amount was debited from my account|N
+TCK-000123|2025-01-29 13:13:23|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-000124|2025-02-22 01:29:52|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000125|2025-07-07 00:52:27|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-000126|2025-01-31 14:47:46|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-000127|2025-02-14 21:58:40|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000128|2025-02-13 20:12:00|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000129|2025-01-19 11:21:38|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000130|2025-04-05 12:12:19|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000131|2025-03-21 13:03:25|urgent|chat|Payment failed but amount was debited from my account|N
+TCK-000132|2025-05-15 10:36:47|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000133|2025-02-10 10:20:47|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000134|2025-06-22 12:45:26|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000135|2025-01-15 21:05:46|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000136|2025-04-25 15:00:01|high|email|Payment failed but amount was debited from my account|Y
+TCK-000137|2025-04-05 00:53:45|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000138|2025-05-24 21:44:18|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000139|2025-02-13 15:22:13|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000140|2025-05-30 21:22:47|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-000141|2025-07-12 03:53:56|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000142|2025-06-02 10:16:43|low|email|Payment failed but amount was debited from my account|Y
+TCK-000143|2025-05-30 21:53:07|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000144|2025-05-26 05:05:12|high|email|Payment failed but amount was debited from my account|Y
+TCK-000145|2025-07-03 20:18:49|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000146|2025-04-15 18:01:19|high|email|Payment failed but amount was debited from my account|N
+TCK-000147|2025-01-09 02:22:27|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000148|2025-04-07 14:31:38|medium|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000149|2025-02-20 17:24:19|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000150|2025-06-04 19:02:03|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000151|2025-01-11 06:05:48|high|chat|Payment failed but amount was debited from my account|N
+TCK-000152|2025-05-28 09:13:02|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000153|2025-05-18 19:43:35|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000154|2025-06-15 23:19:20|medium|email|Unable to login after password reset on the mobile app|N
+TCK-000155|2025-02-10 22:51:05|high|phone|Requesting an invoice copy for the last order placed|N
+TCK-000156|2025-02-01 09:13:08|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000157|2025-02-16 12:14:09|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000158|2025-01-23 11:56:32|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000159|2025-02-11 07:18:32|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000160|2025-04-12 11:40:52|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-000161|2025-04-17 12:09:30|low|email|Unable to login after password reset on the mobile app|N
+TCK-000162|2025-03-24 17:57:16|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000163|2025-01-04 11:59:24|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000164|2025-04-10 02:10:32|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-000165|2025-07-11 16:40:10|medium|phone|Payment failed but amount was debited from my account|N
+TCK-000166|2025-06-25 15:27:35|high|email|Payment failed but amount was debited from my account|Y
+TCK-000167|2025-07-15 04:03:18|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000168|2025-01-04 20:38:16|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-000169|2025-01-15 16:51:16|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-000170|2025-05-08 05:11:14|medium|email|Unable to login after password reset on the mobile app|N
+TCK-000171|2025-04-29 05:12:11|low|email|Payment failed but amount was debited from my account|N
+TCK-000172|2025-07-19 07:19:10|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000173|2025-06-28 09:40:53|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-000174|2025-01-19 15:47:12|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000175|2025-01-24 18:49:36|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000176|2025-04-14 14:41:39|low|email|Payment failed but amount was debited from my account|Y
+TCK-000177|2025-05-11 02:03:08|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-000178|2025-04-26 16:00:19|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000179|2025-02-13 00:12:15|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000180|2025-01-25 12:32:50|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000181|2025-06-09 20:12:17|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000182|2025-06-30 04:03:46|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000183|2025-06-10 02:31:29|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000184|2025-05-04 22:49:49|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000185|2025-05-29 23:24:16|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000186|2025-07-08 12:23:37|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000187|2025-07-04 23:55:37|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000188|2025-06-20 07:21:04|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000189|2025-01-28 08:18:29|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-000190|2025-04-15 04:23:08|high|email|Payment failed but amount was debited from my account|N
+TCK-000191|2025-02-08 09:03:56|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000192|2025-06-19 15:02:55|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000193|2025-06-13 07:09:23|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000194|2025-03-19 07:35:07|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000195|2025-05-27 21:25:05|high|phone|Payment failed but amount was debited from my account|N
+TCK-000196|2025-07-02 18:35:11|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000197|2025-01-05 07:36:20|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000198|2025-05-14 14:20:55|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000199|2025-02-19 04:04:34|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-000200|2025-01-19 11:49:06|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000201|2025-02-02 14:22:29|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000202|2025-07-06 21:01:21|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000203|2025-03-29 01:59:34|urgent|chat|Payment failed but amount was debited from my account|N
+TCK-000204|2025-07-03 09:22:49|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000205|2025-07-19 04:58:43|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000206|2025-05-10 15:29:39|medium|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000207|2025-02-01 04:22:41|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000208|2025-02-18 14:10:21|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000209|2025-04-01 22:19:46|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000210|2025-06-16 05:45:02|urgent|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000211|2025-06-04 15:41:09|medium|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000212|2025-02-04 11:56:02|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000213|2025-03-06 21:13:07|low|chat|Payment failed but amount was debited from my account|N
+TCK-000214|2025-03-13 18:41:45|high|email|Payment failed but amount was debited from my account|Y
+TCK-000215|2025-04-03 19:44:41|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000216|2025-07-08 22:10:52|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000217|2025-07-12 19:45:03|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000218|2025-03-12 17:35:34|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-000219|2025-06-08 00:32:18|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000220|2025-04-01 10:11:30|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000221|2025-05-06 01:23:37|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000222|2025-06-19 11:53:04|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000223|2025-01-31 19:14:36|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000224|2025-06-21 03:31:09|medium|phone|Unable to login after password reset on the mobile app|N
+TCK-000225|2025-02-04 09:48:01|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000226|2025-02-14 17:03:29|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000227|2025-02-25 21:21:53|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000228|2025-05-13 11:35:37|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000229|2025-03-10 08:59:34|urgent|email|Requesting an invoice copy for the last order placed|N
+TCK-000230|2025-01-04 12:09:47|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000231|2025-04-14 08:07:23|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000232|2025-01-05 03:10:59|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000233|2025-05-08 00:01:16|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000234|2025-07-18 17:47:51|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000235|2025-05-06 22:06:19|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-000236|2025-06-23 23:23:32|high|chat|Payment failed but amount was debited from my account|N
+TCK-000237|2025-06-24 04:57:43|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000238|2025-02-23 05:06:44|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000239|2025-06-27 00:32:08|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000240|2025-05-08 06:03:10|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000241|2025-02-12 03:49:55|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-000242|2025-05-06 17:23:44|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000243|2025-01-17 01:34:18|high|email|Requesting an invoice copy for the last order placed|N
+TCK-000244|2025-04-16 16:23:41|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-000245|2025-06-06 23:26:42|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-000246|2025-06-16 06:47:40|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000247|2025-01-13 16:54:41|urgent|email|Payment failed but amount was debited from my account|N
+TCK-000248|2025-03-11 03:55:17|medium|chat|Payment failed but amount was debited from my account|N
+TCK-000249|2025-07-01 00:45:47|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000250|2025-07-05 13:11:10|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000251|2025-06-07 19:55:12|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000252|2025-05-30 10:24:53|low|email|Payment failed but amount was debited from my account|Y
+TCK-000253|2025-06-03 21:19:56|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000254|2025-07-03 13:16:33|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-000255|2025-01-30 01:08:10|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000256|2025-02-20 14:12:14|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000257|2025-01-26 14:57:19|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000258|2025-06-04 01:47:38|low|email|Unable to login after password reset on the mobile app|N
+TCK-000259|2025-05-26 18:33:25|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000260|2025-06-13 04:52:24|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000261|2025-04-26 02:17:40|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000262|2025-03-14 03:42:36|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000263|2025-04-28 02:44:23|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000264|2025-01-25 13:47:34|urgent|email|Unable to login after password reset on the mobile app|N
+TCK-000265|2025-01-27 22:19:49|medium|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000266|2025-03-18 17:18:54|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000267|2025-01-19 17:47:35|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000268|2025-06-10 14:49:21|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000269|2025-05-23 11:26:02|urgent|email|Requesting an invoice copy for the last order placed|N
+TCK-000270|2025-01-30 23:44:45|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000271|2025-03-25 01:32:36|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000272|2025-02-10 13:42:06|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-000273|2025-06-19 05:26:00|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000274|2025-03-31 19:18:46|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000275|2025-07-10 18:22:32|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-000276|2025-01-15 15:06:51|high|chat|Payment failed but amount was debited from my account|N
+TCK-000277|2025-05-15 05:34:12|high|phone|Payment failed but amount was debited from my account|N
+TCK-000278|2025-04-12 15:26:40|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000279|2025-04-08 16:32:52|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000280|2025-02-14 08:12:13|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-000281|2025-05-03 22:11:47|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000282|2025-04-27 09:22:33|high|phone|Unable to login after password reset on the mobile app|N
+TCK-000283|2025-07-05 02:52:25|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000284|2025-05-18 03:35:27|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000285|2025-04-27 22:24:31|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000286|2025-02-02 11:09:51|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000287|2025-04-25 21:57:27|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000288|2025-01-19 01:30:01|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000289|2025-03-17 02:01:51|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000290|2025-07-01 19:06:00|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000291|2025-06-09 17:22:31|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000292|2025-03-24 15:51:19|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000293|2025-06-01 17:32:34|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000294|2025-05-13 09:43:51|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000295|2025-03-27 05:25:42|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000296|2025-01-30 22:20:05|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000297|2025-06-23 10:15:44|high|phone|Requesting an invoice copy for the last order placed|N
+TCK-000298|2025-05-22 13:03:50|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000299|2025-04-14 23:36:42|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000300|2025-06-12 15:44:44|medium|email|Unable to login after password reset on the mobile app|N
+TCK-000301|2025-06-13 21:31:34|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000302|2025-01-25 17:45:52|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000303|2025-06-11 08:12:09|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000304|2025-01-10 07:55:22|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000305|2025-01-07 18:45:54|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000306|2025-01-01 08:55:27|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000307|2025-07-01 12:39:59|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000308|2025-03-18 16:28:58|urgent|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000309|2025-04-26 12:58:17|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000310|2025-02-02 09:23:01|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000311|2025-04-18 22:28:43|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000312|2025-05-24 14:27:19|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000313|2025-05-21 09:11:17|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000314|2025-04-15 10:24:00|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000315|2025-04-25 21:38:03|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000316|2025-04-07 15:31:21|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000317|2025-05-30 06:35:31|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-000318|2025-06-11 06:10:48|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000319|2025-02-14 09:15:49|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000320|2025-03-06 12:53:44|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000321|2025-01-30 03:01:45|low|chat|Unable to login after password reset on the mobile app|N
+TCK-000322|2025-01-17 11:22:29|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000323|2025-06-17 18:16:21|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000324|2025-05-08 02:02:41|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000325|2025-03-14 02:07:12|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000326|2025-01-10 07:11:05|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-000327|2025-05-30 00:34:56|urgent|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000328|2025-01-28 00:03:11|high|email|Payment failed but amount was debited from my account|Y
+TCK-000329|2025-01-30 20:15:26|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000330|2025-01-30 19:26:07|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000331|2025-01-08 23:45:24|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000332|2025-05-17 22:09:01|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000333|2025-05-31 04:27:05|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000334|2025-03-07 07:35:06|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000335|2025-01-28 23:39:55|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000336|2025-07-02 00:56:21|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000337|2025-05-13 03:36:13|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000338|2025-05-09 02:53:10|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000339|2025-06-01 19:11:59|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000340|2025-04-28 14:57:31|medium|chat|Requesting an invoice copy for the last order placed|N
+TCK-000341|2025-06-17 08:41:44|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000342|2025-05-28 09:14:19|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000343|2025-03-15 12:19:10|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000344|2025-03-15 11:01:08|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000345|2025-03-20 08:24:52|high|chat|Payment failed but amount was debited from my account|N
+TCK-000346|2025-01-17 00:34:37|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000347|2025-07-17 08:11:58|high|chat|Payment failed but amount was debited from my account|N
+TCK-000348|2025-05-01 20:27:56|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000349|2025-06-14 17:45:08|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000350|2025-04-30 16:59:56|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000351|2025-06-15 10:35:10|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000352|2025-01-12 12:38:19|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000353|2025-01-06 02:48:06|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000354|2025-03-10 00:57:12|high|chat|Unable to login after password reset on the mobile app|N
+TCK-000355|2025-07-07 20:16:05|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000356|2025-05-08 21:19:40|high|email|Payment failed but amount was debited from my account|Y
+TCK-000357|2025-06-13 23:30:41|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-000358|2025-03-10 05:01:47|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000359|2025-06-12 05:33:14|high|email|Payment failed but amount was debited from my account|Y
+TCK-000360|2025-03-31 01:13:00|medium|chat|Payment failed but amount was debited from my account|N
+TCK-000361|2025-04-16 06:09:10|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000362|2025-02-23 23:09:08|medium|chat|Payment failed but amount was debited from my account|N
+TCK-000363|2025-07-07 14:33:03|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000364|2025-02-22 03:41:34|high|chat|Unable to login after password reset on the mobile app|N
+TCK-000365|2025-06-08 13:49:50|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000366|2025-07-02 00:54:42|urgent|phone|Requesting an invoice copy for the last order placed|N
+TCK-000367|2025-06-27 19:02:26|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000368|2025-06-21 16:01:15|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000369|2025-01-08 19:01:49|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000370|2025-01-21 03:52:25|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000371|2025-05-12 03:24:12|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000372|2025-05-30 06:42:25|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-000373|2025-06-24 16:49:42|low|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000374|2025-02-28 21:44:45|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000375|2025-05-11 19:50:22|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000376|2025-06-26 17:30:49|urgent|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000377|2025-04-26 00:30:05|low|email|Payment failed but amount was debited from my account|Y
+TCK-000378|2025-05-29 23:54:24|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000379|2025-03-12 11:48:33|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000380|2025-02-18 22:23:22|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000381|2025-06-21 04:21:48|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000382|2025-04-22 16:28:42|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000383|2025-02-06 00:01:25|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000384|2025-04-03 12:14:01|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000385|2025-06-14 19:50:43|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000386|2025-03-30 22:58:23|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000387|2025-04-14 19:26:22|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000388|2025-03-10 11:59:13|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000389|2025-04-16 15:00:10|high|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000390|2025-04-05 12:42:13|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000391|2025-01-20 18:57:03|medium|phone|Unable to login after password reset on the mobile app|N
+TCK-000392|2025-07-10 08:05:58|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000393|2025-05-20 18:42:10|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000394|2025-01-17 11:01:23|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000395|2025-04-20 21:28:57|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000396|2025-04-14 21:54:48|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000397|2025-05-10 21:00:08|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000398|2025-02-12 22:48:03|urgent|phone|Requesting an invoice copy for the last order placed|N
+TCK-000399|2025-04-21 04:46:38|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000400|2025-03-03 04:28:34|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-000401|2025-06-15 13:27:58|high|email|Payment failed but amount was debited from my account|Y
+TCK-000402|2025-05-14 17:55:42|high|phone|Unable to login after password reset on the mobile app|N
+TCK-000403|2025-01-21 08:20:21|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000404|2025-01-26 09:49:14|high|email|Requesting an invoice copy for the last order placed|N
+TCK-000405|2025-03-11 12:37:12|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000406|2025-03-26 23:31:32|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000407|2025-07-17 19:26:49|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000408|2025-05-05 07:18:05|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000409|2025-07-16 21:55:22|high|chat|Unable to login after password reset on the mobile app|N
+TCK-000410|2025-05-14 23:23:00|low|chat|Payment failed but amount was debited from my account|N
+TCK-000411|2025-02-13 01:42:15|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000412|2025-05-17 13:03:12|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000413|2025-02-18 20:29:30|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000414|2025-04-04 04:03:47|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000415|2025-03-30 23:19:56|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000416|2025-03-24 02:32:57|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000417|2025-03-24 09:03:02|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000418|2025-04-20 03:38:17|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-000419|2025-03-10 18:03:55|urgent|email|Requesting an invoice copy for the last order placed|N
+TCK-000420|2025-06-14 12:41:34|high|email|Payment failed but amount was debited from my account|N
+TCK-000421|2025-05-30 11:40:31|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000422|2025-07-05 02:15:52|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000423|2025-01-30 03:20:28|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000424|2025-01-09 20:18:39|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000425|2025-01-08 00:25:08|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000426|2025-07-01 09:55:06|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000427|2025-03-15 13:44:54|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000428|2025-05-29 14:01:45|medium|phone|Unable to login after password reset on the mobile app|N
+TCK-000429|2025-03-30 00:22:20|high|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000430|2025-03-11 00:04:39|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000431|2025-06-18 02:51:37|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000432|2025-04-21 18:17:12|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000433|2025-01-09 13:22:18|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000434|2025-06-11 08:08:47|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000435|2025-02-17 03:08:47|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000436|2025-02-10 12:27:04|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000437|2025-04-08 05:40:34|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000438|2025-04-13 22:43:52|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000439|2025-03-05 15:50:05|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000440|2025-06-02 02:24:19|high|email|Payment failed but amount was debited from my account|Y
+TCK-000441|2025-05-11 19:48:51|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000442|2025-02-03 11:38:14|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-000443|2025-06-08 22:35:25|high|email|Requesting an invoice copy for the last order placed|N
+TCK-000444|2025-07-04 09:59:36|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000445|2025-06-23 00:55:41|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-000446|2025-05-02 11:03:09|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000447|2025-05-29 23:50:52|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000448|2025-06-14 20:30:56|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000449|2025-04-17 13:12:32|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-000450|2025-02-09 07:06:08|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000451|2025-02-06 04:10:15|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000452|2025-03-02 12:07:39|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000453|2025-02-23 13:59:28|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000454|2025-02-22 16:46:57|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000455|2025-06-25 07:26:00|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000456|2025-02-03 07:19:34|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000457|2025-05-27 22:27:20|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000458|2025-03-14 18:10:54|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000459|2025-01-12 08:32:07|low|chat|Unable to login after password reset on the mobile app|N
+TCK-000460|2025-04-17 15:01:44|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000461|2025-05-28 03:45:52|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000462|2025-01-27 04:09:21|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000463|2025-03-29 09:04:41|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000464|2025-05-26 07:33:39|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000465|2025-07-04 20:51:09|high|phone|Payment failed but amount was debited from my account|N
+TCK-000466|2025-03-01 01:08:33|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000467|2025-03-31 02:33:16|medium|email|Payment failed but amount was debited from my account|N
+TCK-000468|2025-07-14 21:11:41|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000469|2025-05-20 08:26:05|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000470|2025-04-25 09:32:21|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000471|2025-03-17 05:43:38|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000472|2025-06-16 21:46:02|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000473|2025-05-10 07:48:53|medium|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000474|2025-05-29 03:36:24|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000475|2025-02-14 18:19:52|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000476|2025-02-17 00:50:35|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000477|2025-07-12 14:21:30|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000478|2025-01-18 14:32:16|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000479|2025-07-04 03:39:38|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000480|2025-07-06 14:54:22|low|email|Unable to login after password reset on the mobile app|N
+TCK-000481|2025-05-07 13:15:25|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000482|2025-01-15 01:55:24|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000483|2025-03-31 21:53:41|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000484|2025-02-10 06:34:23|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000485|2025-01-27 21:39:48|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000486|2025-03-21 18:31:59|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000487|2025-07-01 02:42:43|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000488|2025-07-13 14:42:38|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000489|2025-05-29 02:41:15|high|email|Unable to login after password reset on the mobile app|N
+TCK-000490|2025-06-23 12:16:44|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000491|2025-06-19 01:47:48|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-000492|2025-02-12 16:31:55|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000493|2025-07-04 02:54:57|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000494|2025-03-23 23:03:19|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-000495|2025-01-13 08:30:54|low|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000496|2025-01-21 21:21:44|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000497|2025-03-07 03:33:49|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000498|2025-06-18 11:55:44|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000499|2025-06-24 07:54:37|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000500|2025-01-30 03:40:49|urgent|phone|Requesting an invoice copy for the last order placed|N
+TCK-000501|2025-06-25 22:09:45|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-000502|2025-05-19 19:11:33|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000503|2025-07-12 02:23:29|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000504|2025-04-30 00:02:34|low|email|Unable to login after password reset on the mobile app|N
+TCK-000505|2025-02-14 18:12:08|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000506|2025-06-05 07:22:13|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000507|2025-02-15 10:14:09|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-000508|2025-03-21 10:03:40|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000509|2025-05-17 13:42:00|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000510|2025-04-19 08:40:10|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000511|2025-04-15 04:00:12|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000512|2025-05-18 16:57:32|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000513|2025-01-31 06:19:11|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000514|2025-07-01 12:35:07|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-000515|2025-05-16 23:17:20|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000516|2025-04-07 14:56:42|urgent|email|Payment failed but amount was debited from my account|N
+TCK-000517|2025-06-27 15:46:39|medium|phone|Unable to login after password reset on the mobile app|N
+TCK-000518|2025-03-12 15:32:21|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000519|2025-01-23 06:28:53|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000520|2025-03-11 01:06:15|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000521|2025-02-28 22:12:20|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000522|2025-05-13 03:05:20|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000523|2025-05-15 19:20:43|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000524|2025-03-18 03:13:20|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000525|2025-06-18 10:03:48|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000526|2025-01-06 08:24:43|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000527|2025-02-24 18:35:59|urgent|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000528|2025-06-01 00:46:46|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000529|2025-05-29 02:31:48|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000530|2025-04-03 01:45:25|high|email|Unable to login after password reset on the mobile app|N
+TCK-000531|2025-01-11 05:19:53|urgent|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000532|2025-04-17 22:26:40|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000533|2025-02-09 16:07:27|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000534|2025-04-12 01:46:00|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000535|2025-01-19 05:09:49|low|email|Requesting an invoice copy for the last order placed|N
+TCK-000536|2025-02-21 22:05:08|high|chat|Payment failed but amount was debited from my account|N
+TCK-000537|2025-01-19 21:42:28|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000538|2025-06-02 20:26:32|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000539|2025-03-21 17:36:54|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000540|2025-02-05 16:54:55|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000541|2025-04-11 08:33:49|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000542|2025-01-14 15:43:07|low|email|Payment failed but amount was debited from my account|Y
+TCK-000543|2025-03-14 22:00:42|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000544|2025-07-06 10:41:20|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000545|2025-02-26 17:26:04|medium|email|Unable to login after password reset on the mobile app|N
+TCK-000546|2025-06-19 04:54:24|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000547|2025-01-17 03:04:59|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-000548|2025-04-27 13:46:33|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000549|2025-05-25 13:04:03|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000550|2025-05-04 07:53:47|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000551|2025-06-09 11:46:22|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000552|2025-07-06 06:17:40|low|email|Payment failed but amount was debited from my account|N
+TCK-000553|2025-06-07 18:25:27|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000554|2025-05-04 14:30:18|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000555|2025-01-06 10:38:16|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000556|2025-06-30 11:39:07|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000557|2025-05-06 20:32:45|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000558|2025-06-29 00:37:45|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000559|2025-01-05 02:55:45|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000560|2025-06-12 12:40:18|medium|phone|Payment failed but amount was debited from my account|N
+TCK-000561|2025-07-08 05:44:16|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-000562|2025-06-18 13:49:38|low|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000563|2025-06-06 17:41:56|medium|chat|Requesting an invoice copy for the last order placed|N
+TCK-000564|2025-06-29 23:03:05|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000565|2025-05-23 11:35:44|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000566|2025-04-10 20:14:33|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000567|2025-04-01 14:06:38|medium|chat|Payment failed but amount was debited from my account|N
+TCK-000568|2025-01-22 21:50:25|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-000569|2025-07-02 01:10:14|low|email|Payment failed but amount was debited from my account|N
+TCK-000570|2025-05-23 00:04:41|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000571|2025-06-08 10:12:01|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000572|2025-07-07 19:47:18|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000573|2025-03-28 21:53:11|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000574|2025-03-07 04:01:59|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000575|2025-05-14 18:48:56|low|phone|Payment failed but amount was debited from my account|N
+TCK-000576|2025-03-14 23:09:21|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000577|2025-04-02 08:11:48|medium|phone|Unable to login after password reset on the mobile app|N
+TCK-000578|2025-03-13 05:16:40|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000579|2025-04-13 22:40:13|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000580|2025-03-25 14:54:30|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000581|2025-07-11 02:06:57|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000582|2025-02-04 12:40:25|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000583|2025-03-20 05:43:44|medium|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000584|2025-05-25 23:15:32|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000585|2025-02-17 23:25:47|high|phone|Unable to login after password reset on the mobile app|N
+TCK-000586|2025-04-11 03:20:09|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000587|2025-03-23 04:44:43|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000588|2025-03-30 12:40:11|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000589|2025-01-31 08:10:06|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000590|2025-03-19 01:46:08|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000591|2025-04-19 04:19:33|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000592|2025-01-10 21:23:27|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000593|2025-06-30 13:07:03|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000594|2025-04-06 12:28:23|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000595|2025-04-30 21:23:54|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000596|2025-01-15 05:38:57|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000597|2025-03-12 14:58:39|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000598|2025-01-15 17:34:15|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000599|2025-05-20 05:07:26|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000600|2025-02-27 08:53:45|urgent|phone|Requesting an invoice copy for the last order placed|N
+TCK-000601|2025-07-13 05:46:38|high|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000602|2025-02-22 23:09:04|high|chat|Payment failed but amount was debited from my account|N
+TCK-000603|2025-02-19 11:47:14|high|email|Requesting an invoice copy for the last order placed|N
+TCK-000604|2025-07-01 21:55:05|urgent|email|Requesting an invoice copy for the last order placed|N
+TCK-000605|2025-04-11 04:47:30|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000606|2025-04-19 04:19:21|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000607|2025-07-18 12:01:07|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000608|2025-07-01 19:14:20|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000609|2025-04-21 08:42:14|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000610|2025-06-19 21:46:39|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000611|2025-05-31 22:59:07|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-000612|2025-07-13 14:21:46|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000613|2025-01-31 19:27:10|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000614|2025-04-25 16:56:04|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000615|2025-01-14 23:53:01|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-000616|2025-02-05 04:59:49|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000617|2025-05-18 17:07:25|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000618|2025-04-13 08:45:08|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000619|2025-03-10 04:09:00|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000620|2025-05-13 06:38:20|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000621|2025-06-01 16:10:20|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000622|2025-02-18 15:34:11|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000623|2025-01-02 14:29:56|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000624|2025-05-04 07:06:08|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000625|2025-05-12 08:05:13|low|email|Payment failed but amount was debited from my account|N
+TCK-000626|2025-02-04 14:21:51|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000627|2025-02-08 17:50:57|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000628|2025-01-18 02:40:56|low|email|Payment failed but amount was debited from my account|Y
+TCK-000629|2025-03-04 05:32:19|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000630|2025-07-14 23:56:40|low|email|Payment failed but amount was debited from my account|Y
+TCK-000631|2025-05-21 05:32:27|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-000632|2025-03-28 01:38:00|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-000633|2025-01-10 14:27:46|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000634|2025-02-01 04:48:23|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000635|2025-01-30 23:41:04|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000636|2025-01-14 15:33:23|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000637|2025-01-18 01:14:10|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000638|2025-02-28 07:10:43|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000639|2025-05-27 23:15:11|medium|email|Unable to login after password reset on the mobile app|N
+TCK-000640|2025-04-26 17:53:59|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000641|2025-06-24 11:35:02|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000642|2025-03-11 20:59:51|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000643|2025-03-14 18:54:19|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000644|2025-02-04 21:08:01|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000645|2025-02-14 20:17:14|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000646|2025-03-28 20:56:18|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000647|2025-04-19 03:46:34|high|phone|Payment failed but amount was debited from my account|N
+TCK-000648|2025-04-02 19:43:56|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000649|2025-06-06 20:42:25|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000650|2025-03-11 04:16:19|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000651|2025-06-22 18:28:52|high|phone|Payment failed but amount was debited from my account|N
+TCK-000652|2025-06-06 14:30:43|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000653|2025-05-12 00:26:40|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000654|2025-03-01 13:28:14|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000655|2025-03-31 11:59:18|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-000656|2025-06-25 23:07:12|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000657|2025-06-04 01:40:36|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000658|2025-02-05 06:15:27|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000659|2025-07-16 08:03:49|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000660|2025-04-07 16:11:58|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000661|2025-03-13 11:38:17|low|chat|Unable to login after password reset on the mobile app|N
+TCK-000662|2025-06-03 00:01:24|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000663|2025-05-23 08:03:17|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000664|2025-03-23 20:50:15|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000665|2025-01-29 05:25:13|urgent|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000666|2025-03-16 15:22:05|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000667|2025-07-07 13:15:04|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-000668|2025-03-29 17:41:05|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000669|2025-04-04 09:38:37|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000670|2025-05-27 02:41:46|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000671|2025-05-19 13:43:38|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-000672|2025-04-03 04:34:46|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000673|2025-03-05 03:05:45|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000674|2025-05-10 23:23:39|medium|phone|Unable to login after password reset on the mobile app|N
+TCK-000675|2025-01-03 01:56:55|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000676|2025-04-29 01:38:54|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000677|2025-06-27 05:37:33|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000678|2025-05-13 17:12:08|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000679|2025-07-17 08:43:25|medium|chat|Requesting an invoice copy for the last order placed|N
+TCK-000680|2025-03-11 16:54:54|low|chat|Payment failed but amount was debited from my account|N
+TCK-000681|2025-03-31 04:44:23|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000682|2025-02-02 20:34:33|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000683|2025-01-22 20:16:24|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-000684|2025-04-22 08:35:28|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000685|2025-05-07 11:46:56|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000686|2025-03-28 02:41:52|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000687|2025-05-27 07:20:04|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000688|2025-07-17 21:02:35|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000689|2025-01-10 21:30:15|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000690|2025-04-26 06:15:05|high|email|Payment failed but amount was debited from my account|Y
+TCK-000691|2025-02-15 21:59:24|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000692|2025-07-14 02:27:51|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000693|2025-06-09 23:09:27|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000694|2025-01-20 19:41:13|high|email|Unable to login after password reset on the mobile app|N
+TCK-000695|2025-01-07 08:32:58|urgent|chat|Payment failed but amount was debited from my account|N
+TCK-000696|2025-06-07 19:20:31|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000697|2025-04-05 07:55:00|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000698|2025-07-06 09:31:21|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000699|2025-02-11 09:16:21|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000700|2025-01-28 22:01:14|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-000701|2025-04-15 08:37:07|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000702|2025-01-04 19:34:54|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000703|2025-01-07 02:07:16|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000704|2025-01-04 08:24:40|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000705|2025-04-03 13:25:14|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000706|2025-05-29 08:49:23|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000707|2025-06-28 10:21:26|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000708|2025-06-01 07:14:02|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000709|2025-05-24 19:31:27|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000710|2025-04-27 03:59:21|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000711|2025-05-13 07:54:02|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000712|2025-04-20 00:21:11|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000713|2025-07-19 18:14:22|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000714|2025-03-08 07:53:48|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000715|2025-06-15 11:42:05|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000716|2025-06-21 11:18:29|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000717|2025-03-02 05:49:43|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-000718|2025-05-04 16:37:25|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000719|2025-03-19 11:31:30|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-000720|2025-07-08 04:01:53|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000721|2025-07-07 23:12:37|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000722|2025-04-18 11:32:52|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000723|2025-06-11 15:44:53|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-000724|2025-01-23 17:50:18|urgent|email|Unable to login after password reset on the mobile app|N
+TCK-000725|2025-02-20 14:49:31|low|email|Payment failed but amount was debited from my account|N
+TCK-000726|2025-06-04 18:07:58|low|email|Payment failed but amount was debited from my account|Y
+TCK-000727|2025-04-09 15:22:23|high|email|Payment failed but amount was debited from my account|Y
+TCK-000728|2025-02-12 08:59:29|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000729|2025-07-02 09:29:48|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000730|2025-01-29 00:59:06|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000731|2025-04-03 01:42:05|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000732|2025-06-27 04:04:02|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000733|2025-07-13 22:30:56|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000734|2025-02-16 22:28:38|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000735|2025-06-17 03:16:14|low|phone|Unable to login after password reset on the mobile app|N
+TCK-000736|2025-05-23 06:18:07|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000737|2025-01-06 18:24:59|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000738|2025-02-14 08:32:33|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000739|2025-04-04 05:29:54|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-000740|2025-05-15 03:21:59|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000741|2025-02-01 17:35:01|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000742|2025-05-22 11:15:39|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000743|2025-05-05 21:46:41|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000744|2025-01-12 05:08:23|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000745|2025-03-22 02:46:29|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000746|2025-07-18 11:08:34|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000747|2025-01-13 14:09:00|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000748|2025-02-27 15:07:14|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000749|2025-04-25 21:14:27|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000750|2025-05-21 15:01:38|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000751|2025-07-13 05:54:36|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000752|2025-01-12 07:30:11|high|email|Payment failed but amount was debited from my account|Y
+TCK-000753|2025-04-03 20:29:36|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000754|2025-04-30 02:24:41|low|chat|Payment failed but amount was debited from my account|N
+TCK-000755|2025-03-20 07:05:32|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000756|2025-06-22 04:11:35|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000757|2025-04-28 15:07:05|low|email|Payment failed but amount was debited from my account|N
+TCK-000758|2025-07-17 06:40:52|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000759|2025-06-29 01:11:25|high|chat|Unable to login after password reset on the mobile app|N
+TCK-000760|2025-01-01 10:22:42|high|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000761|2025-06-10 09:14:32|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000762|2025-02-14 13:39:57|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000763|2025-02-12 13:44:43|low|email|Payment failed but amount was debited from my account|N
+TCK-000764|2025-07-14 04:51:04|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000765|2025-01-13 10:26:26|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000766|2025-01-29 01:44:28|medium|phone|Unable to login after password reset on the mobile app|N
+TCK-000767|2025-04-19 09:35:37|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000768|2025-01-07 10:17:38|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000769|2025-05-04 01:39:23|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000770|2025-03-16 08:15:39|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000771|2025-01-22 06:07:37|low|email|Payment failed but amount was debited from my account|N
+TCK-000772|2025-05-06 17:48:08|low|phone|Payment failed but amount was debited from my account|N
+TCK-000773|2025-06-23 17:58:40|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000774|2025-01-12 01:22:53|low|chat|Payment failed but amount was debited from my account|N
+TCK-000775|2025-06-28 21:46:24|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000776|2025-02-20 13:52:20|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000777|2025-05-20 16:25:42|urgent|email|Unable to login after password reset on the mobile app|N
+TCK-000778|2025-01-28 22:10:38|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000779|2025-03-10 06:59:57|high|phone|Requesting an invoice copy for the last order placed|N
+TCK-000780|2025-02-16 08:41:37|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000781|2025-04-13 19:05:32|urgent|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000782|2025-02-10 22:33:48|high|email|Payment failed but amount was debited from my account|Y
+TCK-000783|2025-01-14 15:08:49|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-000784|2025-04-23 18:08:01|medium|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000785|2025-04-08 08:21:18|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000786|2025-03-01 09:51:47|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000787|2025-02-18 14:43:05|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000788|2025-07-05 10:09:47|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000789|2025-04-27 19:22:59|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000790|2025-07-05 10:35:53|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000791|2025-07-16 17:57:11|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000792|2025-07-16 08:40:30|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000793|2025-03-18 22:05:03|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000794|2025-07-14 13:39:55|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000795|2025-02-03 01:27:29|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000796|2025-01-07 01:43:56|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000797|2025-01-29 05:54:45|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000798|2025-07-04 10:31:12|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000799|2025-04-21 07:51:08|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-000800|2025-06-10 18:22:17|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000801|2025-05-31 10:33:30|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000802|2025-03-16 07:49:40|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000803|2025-04-09 01:11:27|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000804|2025-05-06 04:15:41|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000805|2025-06-10 07:18:36|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000806|2025-01-18 18:52:03|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-000807|2025-04-16 07:49:51|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000808|2025-01-25 14:39:22|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000809|2025-05-14 15:46:52|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000810|2025-03-28 02:38:10|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000811|2025-04-05 13:01:51|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000812|2025-01-22 15:35:15|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000813|2025-06-03 03:23:45|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000814|2025-06-13 07:38:05|low|phone|Unable to login after password reset on the mobile app|N
+TCK-000815|2025-07-08 08:09:44|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000816|2025-02-07 23:54:12|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-000817|2025-04-14 22:23:07|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-000818|2025-07-04 10:36:36|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000819|2025-06-24 03:40:49|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000820|2025-07-16 00:07:05|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000821|2025-06-03 18:56:06|urgent|phone|Requesting an invoice copy for the last order placed|N
+TCK-000822|2025-01-30 06:46:57|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000823|2025-07-03 03:21:00|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000824|2025-05-13 19:09:11|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000825|2025-06-23 15:42:14|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000826|2025-07-11 14:51:09|low|email|Unable to login after password reset on the mobile app|N
+TCK-000827|2025-01-04 00:54:21|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-000828|2025-07-12 13:06:57|high|chat|Unable to login after password reset on the mobile app|N
+TCK-000829|2025-07-19 11:27:25|urgent|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-000830|2025-04-05 00:02:19|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000831|2025-03-23 22:41:21|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000832|2025-06-12 14:31:15|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000833|2025-06-17 16:53:56|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000834|2025-04-25 07:24:29|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000835|2025-02-04 10:25:45|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000836|2025-01-14 04:38:35|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000837|2025-05-01 01:43:30|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000838|2025-01-08 09:10:00|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000839|2025-07-05 19:10:42|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000840|2025-03-07 15:42:53|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000841|2025-05-10 18:42:13|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000842|2025-03-26 07:34:01|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000843|2025-04-21 10:34:38|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000844|2025-02-23 13:58:55|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000845|2025-06-21 09:51:45|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000846|2025-06-02 16:20:00|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-000847|2025-02-03 03:51:36|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000848|2025-03-19 03:27:20|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000849|2025-02-01 15:21:14|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000850|2025-02-27 04:16:10|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000851|2025-06-01 07:46:41|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000852|2025-01-19 20:52:28|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-000853|2025-03-30 12:36:19|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000854|2025-05-24 14:51:52|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000855|2025-01-19 20:16:47|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-000856|2025-05-02 00:50:17|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000857|2025-07-05 06:42:39|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-000858|2025-03-18 01:28:13|high|email|Payment failed but amount was debited from my account|Y
+TCK-000859|2025-05-07 17:04:31|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000860|2025-05-17 16:08:22|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000861|2025-04-25 06:26:10|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000862|2025-05-11 08:28:05|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000863|2025-01-09 20:00:14|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000864|2025-01-10 11:34:36|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000865|2025-02-28 13:59:28|high|email|Payment failed but amount was debited from my account|N
+TCK-000866|2025-02-26 21:20:19|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000867|2025-07-10 13:17:20|high|phone|Unable to login after password reset on the mobile app|N
+TCK-000868|2025-04-05 14:29:25|high|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000869|2025-03-06 23:11:13|high|email|Payment failed but amount was debited from my account|Y
+TCK-000870|2025-02-11 14:17:40|urgent|email|Payment failed but amount was debited from my account|N
+TCK-000871|2025-01-14 02:25:06|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000872|2025-04-17 05:23:16|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000873|2025-03-28 13:22:39|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000874|2025-01-19 04:08:25|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000875|2025-01-31 23:13:00|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000876|2025-03-06 13:05:57|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-000877|2025-05-27 09:57:03|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-000878|2025-01-30 04:41:18|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000879|2025-02-26 14:58:04|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-000880|2025-03-10 23:50:54|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000881|2025-07-03 21:33:03|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000882|2025-01-11 04:15:16|low|email|Unable to login after password reset on the mobile app|N
+TCK-000883|2025-04-22 17:16:54|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000884|2025-04-20 01:04:46|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000885|2025-05-27 19:49:22|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000886|2025-03-02 01:01:46|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000887|2025-03-24 14:16:44|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000888|2025-04-07 12:53:05|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000889|2025-01-19 07:03:51|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000890|2025-05-14 05:43:19|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000891|2025-05-04 09:13:31|urgent|email|Requesting an invoice copy for the last order placed|N
+TCK-000892|2025-04-15 07:18:05|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000893|2025-07-07 07:37:34|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000894|2025-06-27 04:12:17|low|email|Payment failed but amount was debited from my account|N
+TCK-000895|2025-02-12 04:24:47|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000896|2025-07-19 06:31:08|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000897|2025-06-18 22:55:28|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000898|2025-07-02 15:14:19|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-000899|2025-01-11 07:06:37|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-000900|2025-07-17 01:19:35|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000901|2025-03-09 10:17:16|low|chat|Unable to login after password reset on the mobile app|N
+TCK-000902|2025-03-25 15:36:17|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000903|2025-02-26 12:00:20|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000904|2025-07-13 04:25:25|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000905|2025-04-08 20:12:43|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000906|2025-05-12 00:45:30|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000907|2025-03-31 08:46:29|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-000908|2025-06-27 21:50:21|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000909|2025-03-02 21:11:04|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-000910|2025-01-24 20:32:36|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000911|2025-05-21 03:07:49|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000912|2025-01-24 14:36:22|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000913|2025-04-29 16:18:58|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000914|2025-01-22 19:38:28|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-000915|2025-01-19 13:43:43|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-000916|2025-04-07 19:11:12|high|phone|Unable to login after password reset on the mobile app|N
+TCK-000917|2025-01-22 10:11:35|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000918|2025-06-27 14:37:03|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-000919|2025-04-20 15:33:31|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000920|2025-06-27 17:03:24|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000921|2025-06-27 05:30:50|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000922|2025-01-24 21:34:28|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000923|2025-01-07 20:33:06|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000924|2025-03-21 10:43:51|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-000925|2025-07-11 01:26:40|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-000926|2025-05-21 12:18:12|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000927|2025-04-13 00:30:24|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000928|2025-02-07 07:24:47|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000929|2025-03-20 17:59:04|low|chat|Payment failed but amount was debited from my account|Y
+TCK-000930|2025-02-14 16:44:43|low|email|Payment failed but amount was debited from my account|Y
+TCK-000931|2025-07-07 08:52:16|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000932|2025-02-23 01:58:59|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000933|2025-07-03 22:48:41|low|email|Unable to login after password reset on the mobile app|Y
+TCK-000934|2025-05-21 22:15:04|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000935|2025-07-04 14:10:36|low|email|Requesting an invoice copy for the last order placed|N
+TCK-000936|2025-03-29 03:02:55|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000937|2025-07-19 01:51:39|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-000938|2025-01-20 11:07:25|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000939|2025-05-10 12:51:55|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000940|2025-03-22 13:05:48|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000941|2025-01-15 15:41:02|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000942|2025-05-27 17:07:03|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-000943|2025-02-25 19:27:34|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000944|2025-01-23 20:30:05|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000945|2025-05-08 19:12:27|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000946|2025-02-28 20:13:45|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000947|2025-04-17 18:33:37|high|phone|Requesting an invoice copy for the last order placed|N
+TCK-000948|2025-04-03 21:52:54|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000949|2025-01-02 19:45:15|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000950|2025-06-25 06:51:35|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-000951|2025-01-14 04:10:52|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000952|2025-07-10 15:46:27|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000953|2025-01-07 17:08:03|urgent|email|Requesting an invoice copy for the last order placed|N
+TCK-000954|2025-01-07 09:43:59|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000955|2025-02-21 05:18:34|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000956|2025-01-27 19:03:23|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000957|2025-05-13 01:52:01|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-000958|2025-01-29 09:36:56|medium|chat|Payment failed but amount was debited from my account|N
+TCK-000959|2025-05-08 14:47:00|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000960|2025-05-13 04:24:20|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000961|2025-03-26 14:22:21|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000962|2025-02-23 20:27:38|high|phone|Payment failed but amount was debited from my account|N
+TCK-000963|2025-03-28 10:47:44|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-000964|2025-04-20 13:38:59|high|email|Payment failed but amount was debited from my account|Y
+TCK-000965|2025-06-15 12:36:07|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-000966|2025-04-22 13:17:12|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000967|2025-04-30 20:46:44|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-000968|2025-07-04 10:19:13|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000969|2025-03-27 03:58:26|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-000970|2025-06-24 14:13:47|low|email|Payment failed but amount was debited from my account|Y
+TCK-000971|2025-02-16 20:47:46|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000972|2025-01-30 18:47:16|high|chat|Payment failed but amount was debited from my account|Y
+TCK-000973|2025-01-14 09:22:27|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-000974|2025-03-15 03:19:23|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-000975|2025-01-03 15:24:18|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-000976|2025-06-14 22:31:05|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-000977|2025-02-09 19:27:19|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-000978|2025-05-03 17:52:14|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-000979|2025-02-23 08:52:21|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-000980|2025-02-14 01:03:11|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000981|2025-07-13 08:27:55|urgent|phone|Requesting an invoice copy for the last order placed|N
+TCK-000982|2025-07-10 08:22:40|high|phone|Payment failed but amount was debited from my account|Y
+TCK-000983|2025-01-03 07:31:49|urgent|email|Payment failed but amount was debited from my account|N
+TCK-000984|2025-05-27 08:00:56|high|chat|Payment failed but amount was debited from my account|N
+TCK-000985|2025-06-23 13:52:29|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000986|2025-03-12 10:39:37|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000987|2025-07-04 10:42:18|medium|email|Payment failed but amount was debited from my account|Y
+TCK-000988|2025-03-10 02:17:36|medium|phone|Payment failed but amount was debited from my account|N
+TCK-000989|2025-07-14 05:56:42|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-000990|2025-01-15 01:17:11|high|email|Unable to login after password reset on the mobile app|Y
+TCK-000991|2025-05-29 21:57:55|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-000992|2025-01-11 09:56:24|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-000993|2025-05-15 00:12:00|high|email|Payment failed but amount was debited from my account|N
+TCK-000994|2025-01-03 13:34:56|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-000995|2025-07-11 23:36:04|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-000996|2025-04-04 08:38:06|low|phone|Payment failed but amount was debited from my account|Y
+TCK-000997|2025-02-25 09:29:14|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-000998|2025-05-04 13:03:25|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-000999|2025-06-03 20:21:26|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-001000|2025-01-18 08:42:40|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-001001|2025-04-24 18:05:45|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001002|2025-03-05 06:39:58|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001003|2025-03-23 07:57:43|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001004|2025-05-30 12:01:52|high|chat|Unable to login after password reset on the mobile app|N
+TCK-001005|2025-04-29 14:20:28|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-001006|2025-04-19 06:40:25|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001007|2025-06-21 08:55:01|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-001008|2025-01-29 03:55:15|urgent|chat|Payment failed but amount was debited from my account|N
+TCK-001009|2025-03-21 20:18:17|medium|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001010|2025-01-03 03:35:18|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001011|2025-01-20 15:29:00|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-001012|2025-02-16 04:04:23|low|chat|Payment failed but amount was debited from my account|Y
+TCK-001013|2025-05-24 16:51:23|low|chat|Unable to login after password reset on the mobile app|N
+TCK-001014|2025-06-11 18:23:22|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001015|2025-04-20 03:21:45|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-001016|2025-04-24 12:46:41|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-001017|2025-03-03 17:23:48|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-001018|2025-03-02 01:54:22|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-001019|2025-05-12 00:37:58|high|email|Payment failed but amount was debited from my account|N
+TCK-001020|2025-05-27 12:30:55|high|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001021|2025-03-31 06:15:47|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-001022|2025-03-01 06:38:40|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001023|2025-03-02 18:42:33|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-001024|2025-03-05 04:20:12|low|email|Payment failed but amount was debited from my account|Y
+TCK-001025|2025-06-08 02:14:41|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001026|2025-05-13 02:07:14|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001027|2025-03-24 14:38:39|high|email|Payment failed but amount was debited from my account|Y
+TCK-001028|2025-04-16 16:24:53|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001029|2025-03-18 02:45:02|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001030|2025-05-11 20:02:10|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001031|2025-02-15 05:57:08|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001032|2025-05-12 07:51:10|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001033|2025-01-17 04:00:16|urgent|chat|Payment failed but amount was debited from my account|N
+TCK-001034|2025-02-23 14:27:21|high|email|Payment failed but amount was debited from my account|Y
+TCK-001035|2025-01-31 15:43:24|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-001036|2025-03-23 11:23:55|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001037|2025-02-03 15:21:17|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001038|2025-01-03 04:10:05|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001039|2025-01-12 20:57:28|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001040|2025-01-06 08:59:14|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-001041|2025-01-08 02:45:26|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001042|2025-01-17 14:48:21|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001043|2025-07-08 03:46:14|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-001044|2025-03-30 13:31:54|medium|email|Payment failed but amount was debited from my account|Y
+TCK-001045|2025-04-05 20:18:01|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001046|2025-05-29 15:26:23|high|email|Requesting an invoice copy for the last order placed|N
+TCK-001047|2025-04-26 04:51:42|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-001048|2025-06-03 12:01:52|low|chat|Unable to login after password reset on the mobile app|N
+TCK-001049|2025-06-23 03:03:49|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001050|2025-05-14 23:42:27|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001051|2025-04-25 01:30:31|high|phone|Unable to login after password reset on the mobile app|N
+TCK-001052|2025-02-11 21:14:51|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001053|2025-06-01 09:28:57|high|email|Unable to login after password reset on the mobile app|Y
+TCK-001054|2025-07-09 10:31:37|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001055|2025-02-10 13:07:22|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-001056|2025-02-08 16:45:42|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001057|2025-02-12 20:17:48|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-001058|2025-03-12 01:45:44|high|chat|Payment failed but amount was debited from my account|Y
+TCK-001059|2025-01-10 15:51:26|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001060|2025-05-31 04:55:26|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001061|2025-01-06 01:09:48|medium|email|Payment failed but amount was debited from my account|Y
+TCK-001062|2025-03-11 01:53:38|high|phone|Unable to login after password reset on the mobile app|N
+TCK-001063|2025-02-12 09:46:06|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001064|2025-02-26 07:18:03|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001065|2025-02-07 15:15:39|low|email|Unable to login after password reset on the mobile app|Y
+TCK-001066|2025-02-01 05:25:42|low|email|Payment failed but amount was debited from my account|N
+TCK-001067|2025-02-07 09:31:06|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001068|2025-07-10 23:37:11|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001069|2025-05-26 08:29:16|high|email|Unable to login after password reset on the mobile app|Y
+TCK-001070|2025-03-09 05:28:20|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001071|2025-02-12 06:13:20|low|email|Payment failed but amount was debited from my account|N
+TCK-001072|2025-05-27 06:55:33|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001073|2025-05-23 05:05:47|low|phone|Unable to login after password reset on the mobile app|N
+TCK-001074|2025-06-29 17:20:13|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001075|2025-01-11 08:34:58|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001076|2025-03-25 13:23:34|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001077|2025-04-24 04:37:51|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-001078|2025-04-21 03:28:20|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001079|2025-01-11 03:45:53|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-001080|2025-06-06 01:09:55|high|email|Unable to login after password reset on the mobile app|Y
+TCK-001081|2025-01-30 10:27:08|high|email|Payment failed but amount was debited from my account|Y
+TCK-001082|2025-04-17 09:10:53|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001083|2025-03-03 11:57:49|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-001084|2025-04-28 06:45:53|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001085|2025-03-25 15:20:01|medium|phone|Payment failed but amount was debited from my account|N
+TCK-001086|2025-03-31 17:04:30|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001087|2025-06-14 02:56:04|low|chat|Unable to login after password reset on the mobile app|N
+TCK-001088|2025-03-01 13:42:05|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001089|2025-02-06 03:10:49|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001090|2025-06-02 13:39:51|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-001091|2025-04-09 02:56:06|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001092|2025-01-19 10:43:14|urgent|chat|Payment failed but amount was debited from my account|N
+TCK-001093|2025-02-05 20:24:37|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-001094|2025-03-18 09:06:35|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001095|2025-05-17 12:18:42|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001096|2025-06-10 02:34:09|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-001097|2025-01-28 14:45:11|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001098|2025-05-23 16:27:18|low|email|Payment failed but amount was debited from my account|Y
+TCK-001099|2025-05-12 11:30:27|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001100|2025-01-30 17:45:24|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001101|2025-04-13 17:23:25|low|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001102|2025-07-05 19:14:49|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-001103|2025-04-27 06:20:45|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-001104|2025-06-07 06:15:38|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-001105|2025-03-18 06:21:46|urgent|email|Payment failed but amount was debited from my account|N
+TCK-001106|2025-01-07 10:47:31|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-001107|2025-03-02 07:29:50|medium|phone|Payment failed but amount was debited from my account|N
+TCK-001108|2025-01-27 09:29:25|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001109|2025-03-26 19:12:53|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001110|2025-06-07 16:38:10|urgent|phone|Requesting an invoice copy for the last order placed|N
+TCK-001111|2025-06-10 20:39:28|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001112|2025-05-31 18:11:17|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001113|2025-05-07 11:45:00|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001114|2025-04-26 08:38:25|high|email|Unable to login after password reset on the mobile app|N
+TCK-001115|2025-01-01 13:45:32|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001116|2025-01-26 17:55:47|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001117|2025-02-21 21:29:31|low|email|Payment failed but amount was debited from my account|Y
+TCK-001118|2025-01-28 05:27:01|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001119|2025-05-02 20:23:52|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-001120|2025-04-25 22:25:12|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-001121|2025-05-07 10:55:52|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001122|2025-02-02 08:41:36|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-001123|2025-06-12 21:32:47|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001124|2025-01-31 05:46:16|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-001125|2025-05-27 18:32:09|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-001126|2025-01-11 11:21:48|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001127|2025-01-01 00:57:16|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001128|2025-06-11 06:09:37|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001129|2025-06-11 12:17:09|high|phone|Requesting an invoice copy for the last order placed|N
+TCK-001130|2025-01-25 19:01:07|low|email|Payment failed but amount was debited from my account|Y
+TCK-001131|2025-06-14 00:21:40|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001132|2025-04-01 19:05:02|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-001133|2025-01-21 08:43:42|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-001134|2025-07-01 18:21:04|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-001135|2025-05-23 20:50:43|high|email|Payment failed but amount was debited from my account|Y
+TCK-001136|2025-02-14 14:01:46|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001137|2025-04-27 07:30:17|low|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001138|2025-05-22 06:30:53|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001139|2025-02-20 04:46:57|medium|email|Payment failed but amount was debited from my account|Y
+TCK-001140|2025-03-22 10:28:47|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-001141|2025-02-07 01:50:27|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-001142|2025-06-11 11:29:26|high|phone|Unable to login after password reset on the mobile app|N
+TCK-001143|2025-05-04 23:57:45|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-001144|2025-04-01 13:36:43|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001145|2025-01-25 17:51:10|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001146|2025-05-11 05:33:23|low|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001147|2025-01-27 15:40:56|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001148|2025-03-21 06:14:18|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-001149|2025-06-16 05:43:28|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001150|2025-04-25 01:15:31|medium|phone|Payment failed but amount was debited from my account|N
+TCK-001151|2025-04-02 10:50:40|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001152|2025-07-11 14:31:58|low|email|Requesting an invoice copy for the last order placed|N
+TCK-001153|2025-04-12 08:25:42|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-001154|2025-07-14 04:56:01|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001155|2025-02-16 18:25:37|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001156|2025-04-25 16:03:26|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001157|2025-02-26 12:46:48|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-001158|2025-07-16 21:39:48|medium|chat|Requesting an invoice copy for the last order placed|N
+TCK-001159|2025-02-27 13:16:48|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001160|2025-02-25 21:34:27|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001161|2025-02-04 03:09:27|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-001162|2025-02-04 11:41:01|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001163|2025-07-13 10:05:48|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-001164|2025-05-21 11:27:07|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001165|2025-04-24 14:09:13|low|chat|Unable to login after password reset on the mobile app|N
+TCK-001166|2025-06-27 23:49:48|urgent|email|Requesting an invoice copy for the last order placed|N
+TCK-001167|2025-04-05 09:51:44|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001168|2025-07-04 04:39:12|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001169|2025-03-26 00:21:07|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001170|2025-03-08 17:37:29|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001171|2025-01-07 16:54:19|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001172|2025-05-06 12:37:13|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001173|2025-03-13 15:26:56|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001174|2025-02-21 06:44:11|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001175|2025-04-17 20:12:01|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-001176|2025-03-11 00:16:58|low|chat|Payment failed but amount was debited from my account|N
+TCK-001177|2025-02-08 07:42:41|high|email|Unable to login after password reset on the mobile app|N
+TCK-001178|2025-04-23 20:53:29|low|email|Payment failed but amount was debited from my account|Y
+TCK-001179|2025-01-29 22:10:12|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001180|2025-03-14 12:13:09|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001181|2025-05-19 14:53:17|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-001182|2025-06-29 07:05:08|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-001183|2025-03-04 21:03:02|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001184|2025-05-12 22:39:31|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001185|2025-02-06 18:30:26|high|chat|Payment failed but amount was debited from my account|Y
+TCK-001186|2025-05-12 00:47:04|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001187|2025-01-23 01:12:40|high|phone|Unable to login after password reset on the mobile app|N
+TCK-001188|2025-03-08 01:16:11|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001189|2025-01-20 12:18:06|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-001190|2025-02-09 02:51:56|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-001191|2025-04-23 00:28:25|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001192|2025-03-19 18:26:08|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001193|2025-06-11 19:46:03|high|email|Requesting an invoice copy for the last order placed|N
+TCK-001194|2025-01-21 00:06:12|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-001195|2025-03-09 23:47:34|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001196|2025-05-03 03:17:38|high|phone|Unable to login after password reset on the mobile app|Y
+TCK-001197|2025-01-13 07:20:56|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-001198|2025-04-13 15:58:52|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001199|2025-05-26 15:52:14|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001200|2025-03-27 19:19:02|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-001201|2025-02-25 17:28:51|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-001202|2025-03-12 10:08:14|urgent|email|Unable to login after password reset on the mobile app|N
+TCK-001203|2025-05-09 05:31:44|low|email|Unable to login after password reset on the mobile app|Y
+TCK-001204|2025-02-01 08:41:16|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001205|2025-01-26 01:51:30|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-001206|2025-06-29 12:14:51|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001207|2025-01-01 10:31:03|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001208|2025-05-16 17:55:52|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001209|2025-04-22 17:39:16|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-001210|2025-07-16 01:35:04|low|chat|Unable to login after password reset on the mobile app|N
+TCK-001211|2025-05-05 09:36:07|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-001212|2025-05-21 11:46:10|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-001213|2025-03-22 16:48:36|medium|email|Payment failed but amount was debited from my account|Y
+TCK-001214|2025-02-10 18:52:59|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001215|2025-02-14 03:40:14|low|email|Unable to login after password reset on the mobile app|Y
+TCK-001216|2025-06-27 09:07:01|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001217|2025-03-12 08:34:16|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-001218|2025-02-03 06:08:20|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001219|2025-03-22 20:26:36|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-001220|2025-06-12 02:39:29|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-001221|2025-01-28 20:31:04|low|chat|Payment failed but amount was debited from my account|Y
+TCK-001222|2025-02-06 13:13:03|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001223|2025-03-15 08:03:18|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001224|2025-02-04 04:12:49|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001225|2025-04-11 17:29:22|low|email|Payment failed but amount was debited from my account|Y
+TCK-001226|2025-05-15 18:47:50|high|chat|Unable to login after password reset on the mobile app|N
+TCK-001227|2025-04-11 22:19:54|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001228|2025-03-06 00:27:26|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001229|2025-02-06 15:30:42|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001230|2025-05-17 19:35:32|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001231|2025-05-08 13:25:49|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-001232|2025-03-15 19:15:57|medium|chat|Requesting an invoice copy for the last order placed|N
+TCK-001233|2025-01-27 10:36:58|low|chat|Payment failed but amount was debited from my account|Y
+TCK-001234|2025-06-13 08:35:02|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001235|2025-03-14 17:22:54|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001236|2025-05-07 20:47:19|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001237|2025-05-30 16:58:38|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001238|2025-06-08 03:33:21|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001239|2025-04-27 19:11:23|high|chat|Payment failed but amount was debited from my account|Y
+TCK-001240|2025-01-20 09:21:24|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001241|2025-04-21 17:23:08|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001242|2025-06-21 16:17:36|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-001243|2025-01-18 00:34:08|high|email|Payment failed but amount was debited from my account|Y
+TCK-001244|2025-02-16 00:54:05|high|phone|Payment failed but amount was debited from my account|N
+TCK-001245|2025-04-10 20:07:09|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001246|2025-06-23 09:05:01|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001247|2025-05-14 16:23:35|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001248|2025-06-13 20:09:34|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-001249|2025-07-16 01:43:51|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001250|2025-02-09 03:14:58|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001251|2025-03-18 19:50:26|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001252|2025-03-22 07:31:15|high|chat|Unable to login after password reset on the mobile app|N
+TCK-001253|2025-04-04 11:07:52|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-001254|2025-02-28 11:08:59|low|email|Payment failed but amount was debited from my account|Y
+TCK-001255|2025-04-29 09:10:27|low|phone|Unable to login after password reset on the mobile app|N
+TCK-001256|2025-01-25 07:45:32|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001257|2025-06-05 02:46:56|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-001258|2025-04-20 05:58:04|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001259|2025-03-01 22:03:42|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001260|2025-06-24 08:09:17|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001261|2025-06-04 10:07:06|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-001262|2025-04-02 09:19:25|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-001263|2025-05-14 00:38:05|low|email|Unable to login after password reset on the mobile app|N
+TCK-001264|2025-05-14 01:38:08|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-001265|2025-03-31 03:39:54|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001266|2025-02-09 20:39:52|urgent|email|Unable to login after password reset on the mobile app|N
+TCK-001267|2025-02-20 13:56:30|urgent|phone|Payment failed but amount was debited from my account|N
+TCK-001268|2025-03-23 00:30:54|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-001269|2025-04-17 11:00:14|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-001270|2025-06-06 21:24:27|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001271|2025-03-20 21:40:50|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001272|2025-02-07 21:41:57|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001273|2025-03-19 09:54:38|low|email|Unable to login after password reset on the mobile app|Y
+TCK-001274|2025-01-23 00:14:13|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-001275|2025-02-04 15:06:18|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-001276|2025-03-03 01:22:04|high|phone|Requesting an invoice copy for the last order placed|N
+TCK-001277|2025-06-15 06:21:17|urgent|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001278|2025-04-25 19:35:38|urgent|email|Unable to login after password reset on the mobile app|Y
+TCK-001279|2025-04-12 19:35:42|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001280|2025-05-24 19:08:09|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001281|2025-03-25 13:02:29|low|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001282|2025-05-26 09:11:13|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001283|2025-01-23 04:34:36|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-001284|2025-05-23 16:38:33|medium|chat|Requesting an invoice copy for the last order placed|N
+TCK-001285|2025-01-13 23:26:59|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001286|2025-05-17 15:23:45|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001287|2025-02-04 01:13:44|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001288|2025-04-29 18:44:38|urgent|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001289|2025-06-18 06:17:07|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-001290|2025-04-22 00:27:49|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001291|2025-03-22 15:49:51|medium|email|Unable to login after password reset on the mobile app|N
+TCK-001292|2025-05-07 15:48:20|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001293|2025-03-12 03:28:14|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001294|2025-06-03 17:20:47|low|phone|Unable to login after password reset on the mobile app|N
+TCK-001295|2025-07-11 08:25:08|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001296|2025-03-02 13:15:35|low|email|Unable to login after password reset on the mobile app|N
+TCK-001297|2025-03-10 07:30:25|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001298|2025-04-23 02:23:26|medium|phone|Unable to login after password reset on the mobile app|Y
+TCK-001299|2025-03-13 01:28:02|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001300|2025-03-27 04:40:57|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001301|2025-03-10 04:37:34|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-001302|2025-07-12 14:56:14|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001303|2025-04-06 20:32:09|medium|chat|Unable to login after password reset on the mobile app|N
+TCK-001304|2025-01-09 02:21:03|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-001305|2025-01-10 08:22:17|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001306|2025-05-11 22:37:55|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-001307|2025-07-13 08:45:02|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001308|2025-01-04 23:24:06|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001309|2025-03-18 20:55:01|low|email|Payment failed but amount was debited from my account|Y
+TCK-001310|2025-04-23 07:11:05|medium|email|Unable to login after password reset on the mobile app|N
+TCK-001311|2025-04-02 21:58:17|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-001312|2025-05-25 22:03:33|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001313|2025-07-10 20:35:08|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001314|2025-06-11 05:25:06|high|chat|Payment failed but amount was debited from my account|Y
+TCK-001315|2025-06-14 15:16:53|low|chat|Payment failed but amount was debited from my account|Y
+TCK-001316|2025-03-18 14:09:48|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001317|2025-05-08 15:46:48|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-001318|2025-04-28 13:49:12|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001319|2025-01-12 00:47:09|medium|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001320|2025-01-20 04:55:22|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001321|2025-04-30 05:29:23|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001322|2025-02-18 08:56:09|urgent|email|Unable to login after password reset on the mobile app|N
+TCK-001323|2025-07-05 09:08:32|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001324|2025-06-19 16:13:35|urgent|chat|Payment failed but amount was debited from my account|Y
+TCK-001325|2025-03-01 04:43:30|medium|phone|Unable to login after password reset on the mobile app|N
+TCK-001326|2025-05-15 03:48:10|low|email|Payment failed but amount was debited from my account|Y
+TCK-001327|2025-03-18 19:25:15|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001328|2025-04-10 08:28:28|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001329|2025-06-11 21:04:14|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001330|2025-01-21 11:00:15|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001331|2025-03-23 05:08:42|low|chat|Unable to login after password reset on the mobile app|Y
+TCK-001332|2025-04-07 10:34:49|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-001333|2025-04-23 03:18:36|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001334|2025-02-12 13:44:21|medium|email|Requesting an invoice copy for the last order placed|N
+TCK-001335|2025-03-27 20:17:01|low|email|Payment failed but amount was debited from my account|N
+TCK-001336|2025-04-29 15:24:10|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-001337|2025-06-15 08:51:34|urgent|email|Payment failed but amount was debited from my account|Y
+TCK-001338|2025-02-18 09:33:24|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001339|2025-01-26 00:05:32|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-001340|2025-03-21 22:25:59|low|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001341|2025-04-10 17:39:35|medium|phone|Payment failed but amount was debited from my account|Y
+TCK-001342|2025-07-08 17:50:07|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001343|2025-03-13 07:34:02|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-001344|2025-03-01 07:51:13|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001345|2025-07-12 23:53:42|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001346|2025-05-07 03:34:29|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001347|2025-01-15 07:30:45|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001348|2025-05-18 09:59:24|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-001349|2025-04-28 22:29:21|urgent|email|Unable to login after password reset on the mobile app|N
+TCK-001350|2025-03-26 09:47:55|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001351|2025-04-18 20:16:07|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-001352|2025-02-26 16:03:10|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001353|2025-06-13 10:48:49|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001354|2025-04-15 02:06:05|urgent|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001355|2025-04-28 06:55:21|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001356|2025-04-23 14:58:26|medium|chat|Requesting an invoice copy for the last order placed|N
+TCK-001357|2025-01-29 14:34:23|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001358|2025-03-13 13:05:11|medium|email|Unable to login after password reset on the mobile app|N
+TCK-001359|2025-02-14 07:08:33|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001360|2025-05-11 15:44:15|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001361|2025-03-11 16:52:49|low|email|Requesting an invoice copy for the last order placed|N
+TCK-001362|2025-02-11 08:09:19|urgent|chat|Payment failed but amount was debited from my account|N
+TCK-001363|2025-04-29 03:48:47|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-001364|2025-04-28 17:27:23|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001365|2025-03-11 09:34:42|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001366|2025-03-11 10:51:13|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001367|2025-03-10 13:25:41|medium|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001368|2025-04-02 10:28:19|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-001369|2025-03-20 12:34:16|low|chat|Payment failed but amount was debited from my account|Y
+TCK-001370|2025-02-19 19:38:33|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-001371|2025-03-07 02:52:57|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001372|2025-07-06 20:52:39|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001373|2025-03-14 16:13:57|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001374|2025-04-19 20:39:47|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001375|2025-06-12 06:34:47|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-001376|2025-01-17 21:03:02|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001377|2025-05-13 10:01:52|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-001378|2025-04-14 14:16:34|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-001379|2025-03-02 11:07:12|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001380|2025-05-03 09:46:15|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001381|2025-07-15 22:49:31|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001382|2025-01-09 09:22:29|low|email|Requesting an invoice copy for the last order placed|N
+TCK-001383|2025-07-03 22:16:54|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001384|2025-04-21 04:56:56|medium|phone|Requesting an invoice copy for the last order placed|N
+TCK-001385|2025-04-28 01:50:46|urgent|chat|Unable to login after password reset on the mobile app|Y
+TCK-001386|2025-03-14 17:16:57|low|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001387|2025-06-21 08:37:03|medium|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001388|2025-01-30 11:02:47|low|email|Requesting an invoice copy for the last order placed|N
+TCK-001389|2025-04-26 20:32:38|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-001390|2025-04-06 02:08:41|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001391|2025-06-18 20:11:03|high|email|Requesting an invoice copy for the last order placed|N
+TCK-001392|2025-04-25 18:30:32|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001393|2025-03-10 01:59:05|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-001394|2025-02-19 05:38:39|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-001395|2025-03-04 21:35:00|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001396|2025-07-06 14:05:10|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001397|2025-01-31 13:28:36|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-001398|2025-05-06 20:52:39|urgent|email|Requesting an invoice copy for the last order placed|Y
+TCK-001399|2025-03-06 14:56:19|medium|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001400|2025-01-02 15:30:23|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001401|2025-06-20 07:39:35|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001402|2025-02-18 21:31:41|low|email|Payment failed but amount was debited from my account|N
+TCK-001403|2025-03-24 22:33:47|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001404|2025-04-15 16:55:39|urgent|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001405|2025-05-10 08:21:39|medium|chat|Payment failed but amount was debited from my account|Y
+TCK-001406|2025-03-22 07:38:41|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001407|2025-07-07 11:08:55|urgent|email|Payment failed but amount was debited from my account|N
+TCK-001408|2025-01-20 19:21:14|medium|chat|Requesting an invoice copy for the last order placed|N
+TCK-001409|2025-07-19 15:20:17|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001410|2025-05-06 07:56:42|high|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001411|2025-04-20 04:57:21|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001412|2025-02-18 01:17:43|urgent|email|Requesting an invoice copy for the last order placed|N
+TCK-001413|2025-03-09 17:59:32|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001414|2025-06-19 04:32:02|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-001415|2025-07-07 22:02:48|low|chat|Payment failed but amount was debited from my account|N
+TCK-001416|2025-07-19 22:55:28|low|phone|Unable to login after password reset on the mobile app|N
+TCK-001417|2025-06-17 17:10:45|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001418|2025-04-19 10:37:46|urgent|email|Payment failed but amount was debited from my account|N
+TCK-001419|2025-06-21 15:12:55|high|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001420|2025-01-05 02:37:26|high|phone|Payment failed but amount was debited from my account|Y
+TCK-001421|2025-01-07 04:58:31|urgent|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001422|2025-05-18 12:16:40|high|email|Unable to login after password reset on the mobile app|Y
+TCK-001423|2025-04-25 20:29:22|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001424|2025-07-13 10:50:24|low|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001425|2025-06-24 08:28:19|low|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001426|2025-07-18 09:15:07|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001427|2025-02-23 15:51:33|low|email|Payment failed but amount was debited from my account|Y
+TCK-001428|2025-01-06 20:40:18|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001429|2025-05-10 21:53:02|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-001430|2025-04-01 11:23:09|urgent|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001431|2025-04-06 15:58:18|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001432|2025-02-24 12:06:42|urgent|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001433|2025-01-16 06:47:14|high|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001434|2025-04-13 01:01:10|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-001435|2025-07-05 22:05:17|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001436|2025-03-23 00:09:32|low|phone|Payment failed but amount was debited from my account|N
+TCK-001437|2025-07-16 16:47:58|urgent|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001438|2025-01-06 06:01:19|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001439|2025-05-04 02:05:44|high|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001440|2025-03-14 08:46:06|low|email|Payment failed but amount was debited from my account|N
+TCK-001441|2025-06-08 18:43:30|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-001442|2025-05-27 22:16:27|medium|email|Payment failed but amount was debited from my account|Y
+TCK-001443|2025-03-08 10:30:01|low|phone|Unable to login after password reset on the mobile app|Y
+TCK-001444|2025-04-26 18:34:58|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001445|2025-03-11 21:59:46|medium|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001446|2025-02-20 23:47:01|urgent|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001447|2025-03-24 09:27:33|low|phone|Payment failed but amount was debited from my account|N
+TCK-001448|2025-04-21 21:10:24|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001449|2025-03-23 17:37:39|high|email|Delivery delayed beyond the promised date, need an update|N
+TCK-001450|2025-05-14 03:32:55|low|phone|Payment failed but amount was debited from my account|Y
+TCK-001451|2025-06-17 13:14:52|medium|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001452|2025-05-25 17:02:28|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001453|2025-03-13 18:31:26|low|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001454|2025-05-04 06:52:06|high|phone|Unable to login after password reset on the mobile app|N
+TCK-001455|2025-03-29 12:58:56|medium|email|Payment failed but amount was debited from my account|N
+TCK-001456|2025-04-23 12:33:04|low|chat|Payment failed but amount was debited from my account|Y
+TCK-001457|2025-04-11 19:37:55|medium|phone|Requesting an invoice copy for the last order placed|Y
+TCK-001458|2025-01-16 02:46:52|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001459|2025-04-27 13:42:10|high|phone|Unable to login after password reset on the mobile app|N
+TCK-001460|2025-03-23 14:47:33|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-001461|2025-04-07 23:26:57|low|email|Unable to login after password reset on the mobile app|N
+TCK-001462|2025-06-11 15:28:26|high|email|Requesting an invoice copy for the last order placed|Y
+TCK-001463|2025-06-21 12:19:28|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001464|2025-06-03 20:19:58|high|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001465|2025-01-05 13:19:48|urgent|chat|Requesting an invoice copy for the last order placed|N
+TCK-001466|2025-06-05 14:14:50|high|phone|Unable to login after password reset on the mobile app|N
+TCK-001467|2025-03-09 14:47:20|urgent|chat|Unable to login after password reset on the mobile app|N
+TCK-001468|2025-05-09 15:35:40|urgent|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001469|2025-06-22 02:53:35|medium|phone|Payment failed but amount was debited from my account|N
+TCK-001470|2025-04-17 15:22:14|low|chat|Requesting an invoice copy for the last order placed|N
+TCK-001471|2025-04-08 18:15:44|high|chat|Delivery delayed beyond the promised date, need an update|N
+TCK-001472|2025-03-27 20:32:29|medium|email|Delivery delayed beyond the promised date, need an update|Y
+TCK-001473|2025-01-22 01:43:46|medium|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001474|2025-07-19 19:16:34|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-001475|2025-04-16 00:18:08|medium|phone|Delivery delayed beyond the promised date, need an update|N
+TCK-001476|2025-01-12 14:10:42|low|chat|Delivery delayed beyond the promised date, need an update|Y
+TCK-001477|2025-06-26 07:12:39|urgent|phone|Payment failed but amount was debited from my account|Y
+TCK-001478|2025-07-09 06:45:03|urgent|phone|Unable to login after password reset on the mobile app|Y
+TCK-001479|2025-03-21 15:04:59|high|chat|Payment failed but amount was debited from my account|Y
+TCK-001480|2025-02-05 04:56:10|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001481|2025-02-23 14:30:22|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-001482|2025-06-06 04:28:21|medium|email|Unable to login after password reset on the mobile app|Y
+TCK-001483|2025-05-11 19:01:54|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001484|2025-02-01 12:28:17|low|phone|Requesting an invoice copy for the last order placed|N
+TCK-001485|2025-01-11 17:45:06|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001486|2025-04-01 12:16:07|high|phone|Delivery delayed beyond the promised date, need an update|Y
+TCK-001487|2025-05-03 20:23:18|medium|email|Requesting an invoice copy for the last order placed|Y
+TCK-001488|2025-01-20 10:58:04|high|phone|Unable to login after password reset on the mobile app|N
+TCK-001489|2025-03-20 00:14:42|low|phone|Payment failed but amount was debited from my account|N
+TCK-001490|2025-07-19 10:28:30|low|phone|Payment failed but amount was debited from my account|N
+TCK-001491|2025-04-30 18:49:25|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001492|2025-01-15 18:16:40|high|chat|Requesting an invoice copy for the last order placed|N
+TCK-001493|2025-05-05 18:13:10|low|email|Requesting an invoice copy for the last order placed|Y
+TCK-001494|2025-01-06 22:00:07|low|chat|Requesting an invoice copy for the last order placed|Y
+TCK-001495|2025-06-13 00:24:55|medium|chat|Unable to login after password reset on the mobile app|Y
+TCK-001496|2025-07-16 04:05:17|urgent|phone|Unable to login after password reset on the mobile app|N
+TCK-001497|2025-05-26 20:26:26|low|email|Payment failed but amount was debited from my account|N
+TCK-001498|2025-07-18 01:52:06|low|chat|Payment failed but amount was debited from my account|Y
+TCK-001499|2025-04-25 06:16:37|high|chat|Unable to login after password reset on the mobile app|Y
+TCK-001500|2025-03-27 15:05:37|medium|chat|Unable to login after password reset on the mobile app|Y
